@@ -106,3 +106,9 @@ This work is licensed under a [Creative Commons Attribution-ShareAlike 4.0 Inter
 ## Translations
 
 There's [a translation into Chinese of this repo](https://github.com/ia-cas/pandas-cookbook).
+
+## My Learning Notes
+
+I forked this repository to practice Git and GitHub collaboration.
+
+I am currently learning Python, Pandas, and data analysis.
